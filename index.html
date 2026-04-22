@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Speed ROI Calculator | Pintox Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <div class="container">
+      <div class="brand-bar">
+        <img src="Logo-white.png.webp" alt="Pintox Digital logo" class="brand-logo" />
+      </div>
+
+      <div class="hero">
+        <h1>Lead Speed ROI Calculator</h1>
+        <p class="subtext">
+          See how faster lead response and better follow-up could affect your monthly revenue.
+          Use your current lead volume, close rate, deal value, and response time to model a realistic upside scenario.
+        </p>
+        <a class="hero-cta" href="https://pintox.com/#Calendar" target="_blank">SCHEDULE A FREE STRATEGY CALL</a>
+      </div>
+
+      <div class="layout">
+        <div class="card main-card">
+          <div class="section-header">
+            <h2>Enter your current numbers</h2>
+            <span class="pill">Scenario-based estimate</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="input-box">
+              <label for="leads">Leads per month</label>
+              <input type="number" id="leads" min="0" value="100" />
+            </div>
+
+            <div class="input-box">
+              <label for="closeRate">Current close rate (%)</label>
+              <input type="number" id="closeRate" min="0" max="100" step="0.1" value="20" />
+            </div>
+
+            <div class="input-box">
+              <label for="dealValue">Average deal value ($)</label>
+              <input type="number" id="dealValue" min="0" value="2000" />
+            </div>
+
+            <div class="input-box">
+              <label for="currentResponse">Current average response time (minutes)</label>
+              <input type="number" id="currentResponse" min="1" value="20" />
+            </div>
+
+            <div class="input-box">
+              <label for="targetResponse">Target response time (minutes)</label>
+              <input type="number" id="targetResponse" min="1" value="10" />
+            </div>
+
+            <div class="input-box">
+              <label for="scenario">Scenario</label>
+              <select id="scenario">
+                <option value="conservative">Conservative</option>
+                <option value="balanced" selected>Balanced</option>
+                <option value="aggressive">Aggressive</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="insight-box">
+            <h3>How this estimate works</h3>
+            <p>
+              This calculator models the revenue upside from faster lead response by applying a scenario-based close-rate uplift.
+              It is designed to give you a directional estimate, not a guaranteed outcome.
+            </p>
+          </div>
+        </div>
+
+        <div class="card summary-card">
+          <h2>Your projected ROI snapshot</h2>
+
+          <div class="summary-box">
+            <p>Current closed deals / month</p>
+            <h3 id="currentDeals">0</h3>
+          </div>
+
+          <div class="summary-box">
+            <p>Projected closed deals / month</p>
+            <h3 id="projectedDeals">0</h3>
+          </div>
+
+          <div class="summary-box">
+            <p>Additional deals / month</p>
+            <h3 id="extraDeals">0</h3>
+          </div>
+
+          <div class="summary-box highlight">
+            <p>Estimated monthly revenue upside</p>
+            <h3 id="monthlyUpside">$0</h3>
+          </div>
+
+          <div class="summary-box outline">
+            <p>Estimated annual revenue upside</p>
+            <h3 id="annualUpside">$0</h3>
+            <small id="upliftLabel">Balanced scenario applied</small>
+          </div>
+
+          <div class="cta-box">
+            <p class="mini-title">Next Step</p>
+            <p>Want help improving response time, follow-up, and conversion performance?</p>
+            <a class="cta-button" href="https://pintox.com/#Calendar" target="_blank">SCHEDULE A FREE STRATEGY CALL</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <h3>Why businesses use this calculator</h3>
+        <p>
+          Slow response times often create invisible revenue loss. This tool helps you model how faster lead handling and more consistent follow-up could improve your conversion performance.
+        </p>
+        <p class="footer-note">
+          This calculator provides directional estimates based on your inputs, modeled response-time improvement, and selected scenario.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
